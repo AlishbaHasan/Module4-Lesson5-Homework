@@ -1,0 +1,39 @@
+<html>
+    <head>
+        <title>ARRAYS</title>
+    </head>
+    <body>
+        <script>
+            var ages=[10,20,30,40,50]
+            document.write(ages,"<br>")
+            document.write(ages[0],"<br>")
+            document.write(ages[1],"<br>")
+            document.write(ages[2],"<br>")
+            document.write(ages[3],"<br>")
+            document.write(ages[4],"<br>")
+
+            var fruits=["apple","banana","cherry"]
+            document.write("how many elements are there in the fruits array:",fruits.length,"<br>")
+            document.write(fruits.join("--"),"<br>")
+            fruits.pop()
+            document.write(fruits.join("--"))
+
+            function f3(){
+                document.write("bye")
+            }
+            function f2(){
+                document.write("hi ")
+                f3()
+            }
+            function f1(){
+                document.write("hello ")
+                f2()
+            }
+            f1()
+            function FINDSQRT(num){
+                document.write("square root is"+Math.sqrt(num)+"<br>")
+            }
+            FINDSQRT(81)
+        </script>
+    </body>
+</html>
